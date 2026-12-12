@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ntcu-election.github.io/NTCU-Election/sitemap.xml
+Sitemap: https://ntcu-election.github.io/NTCU-Election/sitemap.txt
